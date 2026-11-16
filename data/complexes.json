@@ -2,91 +2,91 @@
   {
     "name": "Нью-Йорк сити (New York city)",
     "district": "Асанбай",
-    "n": 256,
+    "n": 275,
     "median_usd_m2": 1448,
-    "avg_area": 80.9,
+    "avg_area": 80.4,
     "p25": 1280,
-    "p75": 1610
+    "p75": 1605
   },
   {
     "name": "Aalam City",
     "district": "Кара-Жыгач",
-    "n": 241,
-    "median_usd_m2": 1455,
-    "avg_area": 52.9,
-    "p25": 1360,
+    "n": 251,
+    "median_usd_m2": 1458,
+    "avg_area": 53,
+    "p25": 1365,
     "p75": 1602
   },
   {
     "name": "Нью Сити( New city)",
     "district": "Асанбай",
-    "n": 200,
+    "n": 223,
     "median_usd_m2": 1333,
-    "avg_area": 62,
-    "p25": 1150,
-    "p75": 1466
+    "avg_area": 61.3,
+    "p25": 1157,
+    "p75": 1467
   },
   {
     "name": "Esentai (Эсентай)",
     "district": "Тунгуч",
-    "n": 167,
-    "median_usd_m2": 1083,
-    "avg_area": 61.3,
+    "n": 178,
+    "median_usd_m2": 1067,
+    "avg_area": 61.6,
     "p25": 1000,
-    "p75": 1236
-  },
-  {
-    "name": "Tokyo (Токио)",
-    "district": null,
-    "n": 150,
-    "median_usd_m2": 1253,
-    "avg_area": 71.8,
-    "p25": 1186,
-    "p75": 1343
+    "p75": 1231
   },
   {
     "name": "Кап Строй Сити (Capstroy City)",
     "district": "Асанбай",
-    "n": 149,
-    "median_usd_m2": 1713,
-    "avg_area": 81.4,
+    "n": 161,
+    "median_usd_m2": 1712,
+    "avg_area": 81.7,
     "p25": 1395,
     "p75": 1788
   },
   {
+    "name": "Tokyo (Токио)",
+    "district": null,
+    "n": 159,
+    "median_usd_m2": 1253,
+    "avg_area": 72.6,
+    "p25": 1186,
+    "p75": 1351
+  },
+  {
     "name": "ЖК Discovery",
     "district": "Асанбай",
-    "n": 147,
-    "median_usd_m2": 1367,
-    "avg_area": 59,
-    "p25": 1293,
-    "p75": 1538
+    "n": 152,
+    "median_usd_m2": 1370,
+    "avg_area": 59.3,
+    "p25": 1294,
+    "p75": 1614
   },
   {
     "name": "Елисейские поля",
     "district": "Асанбай",
-    "n": 134,
-    "median_usd_m2": 1987,
-    "avg_area": 102.5,
-    "p25": 1867,
-    "p75": 2479
+    "n": 148,
+    "median_usd_m2": 1996,
+    "avg_area": 103,
+    "p25": 1876,
+    "p75": 2646
   },
   {
     "name": "Арт Сити (Art City)",
     "district": "Асанбай",
-    "n": 120,
-    "median_usd_m2": 1671,
-    "avg_area": 64.3,
-    "p25": 1400,
-    "p75": 1851
+    "n": 130,
+    "median_usd_m2": 1679,
+    "avg_area": 63.4,
+    "p25": 1416,
+    "p75": 1855
   },
   {
     "name": "Ак Ниет (Ak Niet)",
     "district": "Кок-Жар",
-    "n": 99,
+    "n": 101,
     "median_usd_m2": 1563,
-    "avg_area": 54.2,
-    "p25": 1442,
+    "avg_area": 53.9,
+    "p25": 1439,
     "p75": 1667
   }
 ]
