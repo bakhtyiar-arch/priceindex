@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-16",
+  "generated_at": "2026-11-23",
   "source": "Realty INDEX",
   "disclaimer": "Данные — атрибуты публичных объявлений. Цены — ЗАПРАШИВАЕМЫЕ (оферта), не цены сделок.",
   "totals": {
-    "all": 30397,
-    "active": 17450,
-    "active_sale": 14937,
-    "active_rent": 2476
+    "all": 31327,
+    "active": 17252,
+    "active_sale": 14798,
+    "active_rent": 2416
   },
   "headline": {
-    "median_sale_usd_m2": 1549,
+    "median_sale_usd_m2": 1550,
     "median_rent_usd_m2_month": 12.6
   }
 }
