@@ -2,7 +2,7 @@
   {
     "name": "Нью-Йорк сити (New York city)",
     "district": "Асанбай",
-    "n": 285,
+    "n": 289,
     "median_usd_m2": 1448,
     "avg_area": 80.7,
     "p25": 1279,
@@ -11,8 +11,8 @@
   {
     "name": "Aalam City",
     "district": "Кара-Жыгач",
-    "n": 252,
-    "median_usd_m2": 1460,
+    "n": 253,
+    "median_usd_m2": 1461,
     "avg_area": 53.1,
     "p25": 1365,
     "p75": 1602
@@ -20,73 +20,73 @@
   {
     "name": "Нью Сити( New city)",
     "district": "Асанбай",
-    "n": 229,
+    "n": 235,
     "median_usd_m2": 1333,
-    "avg_area": 61.3,
-    "p25": 1158,
-    "p75": 1459
+    "avg_area": 61.5,
+    "p25": 1154,
+    "p75": 1458
   },
   {
     "name": "Esentai (Эсентай)",
     "district": "Тунгуч",
-    "n": 188,
-    "median_usd_m2": 1067,
-    "avg_area": 61.5,
-    "p25": 999,
-    "p75": 1239
+    "n": 191,
+    "median_usd_m2": 1086,
+    "avg_area": 61.3,
+    "p25": 1000,
+    "p75": 1244
   },
   {
     "name": "Кап Строй Сити (Capstroy City)",
     "district": "Асанбай",
-    "n": 165,
+    "n": 173,
     "median_usd_m2": 1707,
-    "avg_area": 81.8,
+    "avg_area": 81.5,
     "p25": 1395,
     "p75": 1776
   },
   {
     "name": "Tokyo (Токио)",
     "district": null,
-    "n": 162,
-    "median_usd_m2": 1254,
-    "avg_area": 72.3,
-    "p25": 1186,
-    "p75": 1351
+    "n": 168,
+    "median_usd_m2": 1253,
+    "avg_area": 72.5,
+    "p25": 1184,
+    "p75": 1350
   },
   {
     "name": "ЖК Discovery",
     "district": "Асанбай",
-    "n": 155,
-    "median_usd_m2": 1370,
+    "n": 161,
+    "median_usd_m2": 1372,
     "avg_area": 59.2,
-    "p25": 1293,
-    "p75": 1614
+    "p25": 1295,
+    "p75": 1633
   },
   {
     "name": "Елисейские поля",
     "district": "Асанбай",
-    "n": 150,
+    "n": 154,
     "median_usd_m2": 2000,
-    "avg_area": 102.4,
-    "p25": 1879,
+    "avg_area": 101.7,
+    "p25": 1888,
     "p75": 2646
   },
   {
     "name": "Арт Сити (Art City)",
     "district": "Асанбай",
-    "n": 132,
+    "n": 134,
     "median_usd_m2": 1681,
-    "avg_area": 63.2,
-    "p25": 1425,
+    "avg_area": 63.4,
+    "p25": 1416,
     "p75": 1862
   },
   {
     "name": "Ак Ниет (Ak Niet)",
     "district": "Кок-Жар",
-    "n": 103,
-    "median_usd_m2": 1561,
-    "avg_area": 54.2,
-    "p25": 1442,
+    "n": 107,
+    "median_usd_m2": 1568,
+    "avg_area": 53.9,
+    "p25": 1450,
     "p75": 1667
   }
 ]
